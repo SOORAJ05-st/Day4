@@ -1,0 +1,17 @@
+# Day 4 – Light / Dark Theme Toggle
+
+
+## 📌 Project Description
+This project demonstrates how to switch between Light and Dark themes using **JavaScript DOM manipulation** and **CSS classes**.
+
+
+---
+
+
+## 🔍 Concepts Used
+
+
+### 1. classList.add()
+Adds a class to an element.
+```js
+element.classList.add("dark");
